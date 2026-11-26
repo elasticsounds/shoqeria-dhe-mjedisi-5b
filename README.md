@@ -4,7 +4,7 @@ Accessible digital textbook reader with Albanian and English interfaces, read al
 
 Read the book: https://elasticsounds.github.io/shoqeria-dhe-mjedisi-5b/
 
-The complete reader has 249 screens and 117 activity screens. The book includes Albanian and English narration with Gemini 3.8 Flash TTS and the Kore voice. The 36 supplied sign-language videos follow the original section IDs and are available through the reader toolbar.
+The complete reader has 249 screens and 117 activity screens. The book includes Albanian and English narration with Gemini 3.8 Flash TTS and the Kore voice. Sign-language videos are available through the reader toolbar on 241 of the 249 screens.
 
 ## Run locally
 

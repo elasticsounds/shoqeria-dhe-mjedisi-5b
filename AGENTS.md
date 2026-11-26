@@ -437,4 +437,4 @@ Update both:
 
 Physical PDF pages 1–94 are accounted for; pages 4 and 94 are blank. Pages 21–93 are bilingual in Albanian and English. Their workbook interactions are self-contained `activity_custom_workbook` sections with inline registration. Editable sources, asset provenance and verification reports are in the parent full-book project. All narration uses Gemini 3.8 Flash TTS with Kore in both languages. The reader estimates word highlighting where precise timecodes are absent.
 
-Sign-language recordings are available through the reader controls on the 36 mapped sections. Assignments use stable section IDs from the first 39-section reader.
+Sign-language recordings are available through the reader controls on 241 of the 249 sections. The files are stored once, in `content/i18n/sq/video/` as `sl_<section_id>.mp4`; `content/i18n/en/videos.json` points to the same files with `../../sq/video/` paths, so do not add copies under `en/video/`. Screens without a recording: pg001–pg003, pg015_sec002, pg015_sec003 (covered by the pg015_sec001 recording), pg082_sec002, pg092_sec001 and pg093_sec001.
